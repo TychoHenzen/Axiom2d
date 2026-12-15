@@ -81,7 +81,7 @@ Mutation testing (`cargo-mutants`) is run locally via the `/mutant-hunt` skill i
 - Ideas enter the linked `All Repositories` Project through `/add-backlog-idea` as Backlog issues.
 - `/refine-backlog-item` prepares an issue as a Todo PBI.
 - `/next-ticket` implements and pushes one issue branch; `/submit-draft-pr` creates its draft pull request.
-- Review remains read-only until explicit acceptance.
+- A reviewer agent runs the review on its own and posts its findings, and the finding cap stays as it is. Then one fix pass checks each finding against the current code and applies the ones that hold up. Use `/complete-pr` to merge once the required checks pass. The owner does not need to accept the findings first.
 - `/complete-pr` alone marks work ready, merges, confirms the linked issue, and deletes the branch.
 
 ## Architecture
